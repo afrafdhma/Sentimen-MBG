@@ -1,0 +1,13 @@
+﻿tahap,jumlah_komentar,persen_dari_awal
+0. Data Awal (Tahap 0),1116,100.0
+1a. Hapus komentar kosong,1116,100.0
+1b. Hapus duplikat identik,1103,98.84
+1c. Hapus spam/iklan/judol (-2),1101,98.66
+1d. Hapus < 3 kata awal,1022,91.58
+2. Case folding,1022,91.58
+"3. Ekstrak hashtag, hapus URL/mention",1022,91.58
+4. Emoji (convert) & hapus angka/tanda baca,1022,91.58
+5. Normalisasi slang/typo/kata ulang,1022,91.58
+6. Tokenisasi,1022,91.58
+7. Hapus stopword (negasi dijaga),1022,91.58
+8. Stemming Sastrawi & buang kosong,1019,91.31

@@ -1,0 +1,9 @@
+﻿model,imbalance,cv_f1_mean,cv_f1_std,cv_acc_mean,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro
+Random Forest (class_weight),class_weight,0.6239,0.0242,0.7085,0.7895,0.8974,0.6601,0.7013
+Logistic Regression (SMOTE),smote_5,0.6386,0.0253,0.6891,0.7632,0.8382,0.646,0.6846
+Logistic Regression (class_weight),class_weight,0.647,0.025,0.6911,0.6842,0.5873,0.5904,0.5826
+Naive Bayes (baseline),none,0.5292,0.0173,0.6585,0.6579,0.6954,0.5632,0.5689
+Linear SVM (SMOTE),smote_5,0.6461,0.0197,0.6932,0.7368,0.4926,0.5338,0.5123
+Linear SVM (baseline),none,0.6383,0.0262,0.7054,0.7105,0.4841,0.5131,0.4939
+Linear SVM (class_weight),class_weight,0.6431,0.0217,0.6942,0.6842,0.4716,0.4956,0.483
+Logistic Regression (baseline),none,0.5457,0.0162,0.6677,0.6053,0.4685,0.4325,0.398

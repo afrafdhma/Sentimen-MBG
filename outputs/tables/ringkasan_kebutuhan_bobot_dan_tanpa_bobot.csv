@@ -1,0 +1,7 @@
+﻿kategori,jumlah_komentar,persen_tanpa_bobot,persen_bobot_likes,total_likes,sentimen_rata_tanpa_bobot,sentimen_rata_bobot_likes,persen_negatif,persen_positif
+Lainnya,546,53.58,49.43,3843,0.02,-0.011,12.1,14.1
+Kritik/perbaikan MBG,230,22.57,24.77,6109,-0.391,-0.379,55.2,16.1
+Dukungan MBG,75,7.36,8.0,1860,0.667,0.64,10.7,77.3
+Pendidikan,67,6.58,7.74,2604,0.09,0.117,22.4,31.3
+Ekonomi,62,6.08,6.4,688,-0.065,-0.075,22.6,16.1
+Kesehatan/Gizi,37,3.63,3.36,223,0.216,0.243,13.5,35.1

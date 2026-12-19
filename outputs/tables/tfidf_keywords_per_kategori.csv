@@ -1,0 +1,70 @@
+﻿kategori,keyword,skor_tfidf
+Dukungan MBG,tuju,0.0603
+Dukungan MBG,makan,0.0593
+Dukungan MBG,tidak,0.0512
+Dukungan MBG,gizi,0.0442
+Dukungan MBG,mantap,0.042
+Dukungan MBG,mbg,0.0411
+Dukungan MBG,bagus,0.0405
+Dukungan MBG,makan gizi,0.0375
+Dukungan MBG,anak,0.0369
+Dukungan MBG,gratis,0.0341
+Ekonomi,pajak,0.0836
+Ekonomi,rakyat,0.0585
+Ekonomi,kerja,0.0509
+Ekonomi,makan,0.0498
+Ekonomi,harga,0.0489
+Ekonomi,tidak,0.048
+Ekonomi,bayar,0.0431
+Ekonomi,ekonomi,0.0426
+Ekonomi,bayar pajak,0.0401
+Ekonomi,gratis,0.0387
+Kesehatan/Gizi,stunting,0.0997
+Kesehatan/Gizi,gizi,0.0871
+Kesehatan/Gizi,vaksin,0.0615
+Kesehatan/Gizi,makan,0.0608
+Kesehatan/Gizi,anak,0.0586
+Kesehatan/Gizi,hamil,0.0533
+Kesehatan/Gizi,virus,0.0497
+Kesehatan/Gizi,lahir,0.0402
+Kesehatan/Gizi,sehat,0.0362
+Kesehatan/Gizi,gizi anak,0.0352
+Kritik/perbaikan MBG,tidak,0.0885
+Kritik/perbaikan MBG,enak,0.0708
+Kritik/perbaikan MBG,makan,0.0655
+Kritik/perbaikan MBG,tidak enak,0.0536
+Kritik/perbaikan MBG,anak,0.0484
+Kritik/perbaikan MBG,mbg,0.0456
+Kritik/perbaikan MBG,racun,0.0314
+Kritik/perbaikan MBG,program,0.0251
+Kritik/perbaikan MBG,uang,0.0239
+Kritik/perbaikan MBG,bilang,0.0231
+Lainnya,tidak,0.0435
+Lainnya,anak,0.0357
+Lainnya,makan,0.0255
+Lainnya,buzzer,0.025
+Lainnya,syukur,0.0154
+Lainnya,gratis,0.0146
+Lainnya,jangan,0.0145
+Lainnya,si,0.0129
+Lainnya,program,0.0119
+Lainnya,senang,0.0119
+Pendidikan,sekolah,0.1668
+Pendidikan,guru,0.0606
+Pendidikan,makan,0.0593
+Pendidikan,anak,0.0571
+Pendidikan,tidak,0.0542
+Pendidikan,gratis,0.0433
+Pendidikan,anak sekolah,0.0413
+Pendidikan,uang,0.0338
+Pendidikan,mbg,0.0329
+Pendidikan,didik,0.0327
+Tidak relevan,najwa,0.2653
+Tidak relevan,medsos,0.2562
+Tidak relevan,nyuruh,0.2488
+Tidak relevan,kesini,0.2486
+Tidak relevan,file,0.23
+Tidak relevan,jual,0.2281
+Tidak relevan,epstein,0.2177
+Tidak relevan,komen,0.2177
+Tidak relevan,keren,0.2013
