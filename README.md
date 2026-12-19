@@ -109,11 +109,12 @@ Seluruh model dievaluasi dengan pemisahan data sebelum TF-IDF (anti data leakage
 ```text
 .
 ├── README.md
+├── analisis_komentar_mbg_indonesia.ipynb   # Notebook end-to-end (Tahap 0–8) yang sudah dieksekusi
 └── hasil_bersih_mbg/
     ├── README_SUMBER_DAN_DATA.md           # Ringkasan sumber dan metodologi
     ├── daftar_sumber_postingan.csv         # 30 URL sumber beserta jumlah komentar
     ├── data_bersih/                        # Seluruh tabel CSV bersih dan ringkasan
-    ├── grafik/                             # 20 grafik PNG dan topic_lda_interaktif.html
+    ├── grafik/                             # 20 grafik PNG hasil analisis
     ├── laporan/                            # Laporan akhir format MD dan PDF monokrom
     └── validasi_gold_set/                  # Template 400 sampel validasi manual
 ```
@@ -124,7 +125,7 @@ Seluruh model dievaluasi dengan pemisahan data sebelum TF-IDF (anti data leakage
 
 - Laporan PDF (format monokrom profesional, 3 halaman): [laporan_kesimpulan_mbg.pdf](hasil_bersih_mbg/laporan/laporan_kesimpulan_mbg.pdf)
 - Laporan Markdown: [laporan_kesimpulan_mbg.md](hasil_bersih_mbg/laporan/laporan_kesimpulan_mbg.md)
-- Visualisasi topik interaktif: [topic_lda_interaktif.html](hasil_bersih_mbg/grafik/topic_lda_interaktif.html)
+- Notebook analisis lengkap: [analisis_komentar_mbg_indonesia.ipynb](analisis_komentar_mbg_indonesia.ipynb)
 
 ---
 

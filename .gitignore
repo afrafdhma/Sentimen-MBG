@@ -1,7 +1,10 @@
-# Push ke GitHub hanya hasil data bersih + README.md
+# Push ke GitHub hanya hasil data bersih + README.md + notebook utama (tanpa HTML besar)
 /*
 !.gitignore
 !README.md
+!analisis_komentar_mbg_indonesia.ipynb
 !hasil_bersih_mbg/
 !hasil_bersih_mbg/**
+*.html
+
 
