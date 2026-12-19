@@ -108,26 +108,14 @@ Seluruh model dievaluasi dengan pemisahan data sebelum TF-IDF (anti data leakage
 
 ```text
 .
-├── analisis_komentar_mbg_indonesia.ipynb   # Notebook end-to-end (Tahap 0–8) yang sudah dieksekusi
-├── template_komentar.csv                   # Template skema CSV header-only
-├── data/
-│   ├── raw/                                # Data komentar publik per platform (sudah dianonimkan)
-│   ├── interim/                            # Template Gold Set 400 sampel & data gabungan anonim
-│   ├── processed/                          # Data bersih dan data berlabel anonim
-│   └── kamus_slang_indonesia.csv           # Kamus normalisasi slang/singkatan eksternal
-├── hasil_bersih_mbg/
-│   ├── README_SUMBER_DAN_DATA.md           # Ringkasan sumber dan metodologi
-│   ├── daftar_sumber_postingan.csv         # 30 URL sumber beserta jumlah komentar
-│   ├── data_bersih/                        # Seluruh tabel CSV bersih dan ringkasan
-│   ├── grafik/                             # 20 grafik PNG dan topic_lda_interaktif.html
-│   ├── laporan/                            # Laporan akhir format MD dan PDF monokrom
-│   └── validasi_gold_set/                  # Template 400 sampel validasi manual
-└── outputs/
-    ├── figures/                            # Keluaran grafik dari notebook
-    ├── tables/                             # Keluaran tabel CSV dari notebook
-    ├── models/                             # Model ML terbaik (.joblib)
-    ├── reports/                            # Laporan akhir (.md dan .pdf)
-    └── requirements.txt                    # Versi library saat eksekusi
+├── README.md
+└── hasil_bersih_mbg/
+    ├── README_SUMBER_DAN_DATA.md           # Ringkasan sumber dan metodologi
+    ├── daftar_sumber_postingan.csv         # 30 URL sumber beserta jumlah komentar
+    ├── data_bersih/                        # Seluruh tabel CSV bersih dan ringkasan
+    ├── grafik/                             # 20 grafik PNG dan topic_lda_interaktif.html
+    ├── laporan/                            # Laporan akhir format MD dan PDF monokrom
+    └── validasi_gold_set/                  # Template 400 sampel validasi manual
 ```
 
 ---
@@ -140,13 +128,11 @@ Seluruh model dievaluasi dengan pemisahan data sebelum TF-IDF (anti data leakage
 
 ---
 
-## Cara Menjalankan Ulang (Google Colab / Lokal)
+## Cara Validasi Lanjutan
 
-1. Buka [analisis_komentar_mbg_indonesia.ipynb](analisis_komentar_mbg_indonesia.ipynb) di Google Colab atau Jupyter.
-2. Pada sel instalasi, aktifkan flag `INSTALL_ADVANCED_NLP = True` bila ingin memakai model HuggingFace (`w11wo/indonesian-roberta-base-sentiment-classifier`), BERTopic, UMAP, pyLDAvis, dan LIME.
-3. Sesuaikan parameter pada sel tunggal `CONFIG` (jalur data CSV/XLSX atau URL publik untuk scraping). Token dan kredensial tidak pernah di-hardcode.
-4. Jalankan seluruh sel (`Runtime -> Run all`).
-5. Untuk validasi ilmiah, isi label manual pada `hasil_bersih_mbg/validasi_gold_set/gold_set_untuk_label_manual.csv`, simpan sebagai `data/interim/gold_set_terisi.csv`, lalu jalankan ulang mulai Tahap 3.
+1. Buka template `hasil_bersih_mbg/validasi_gold_set/gold_set_untuk_label_manual.csv`.
+2. Isi kolom `label_sentimen` (`positif`/`netral`/`negatif`) dan `label_kategori` secara manual.
+3. Simpan hasil pengisian sebagai `gold_set_terisi.csv` untuk evaluasi akurasi label otomatis dan perhitungan Cohen's Kappa.
 
 ---
 

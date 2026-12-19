@@ -1,9 +1,7 @@
-__pycache__/
-*.py[cod]
-.ipynb_checkpoints/
-.env
-*.secret
-*.key
-data/raw/*_checkpoint.csv
-Thumbs.db
-.DS_Store
+# Push ke GitHub hanya hasil data bersih + README.md
+/*
+!.gitignore
+!README.md
+!hasil_bersih_mbg/
+!hasil_bersih_mbg/**
+
